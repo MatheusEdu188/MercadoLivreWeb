@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/modal.css">
+    <title>Mercado Livre</title>
+</head>
+<body>
+    <nav>
+        <header>
+            <img class="img-logo-ml" src="./assets/img/Logotipo_MercadoLivre.png" alt="logo mercado livre">
+            <div class="pesquisa-nav">
+                <input id="input-busca" placeholder="Busque Produtos, Marcas e etc..." type="text">
+                <button id="btn-pesquisa"><img id="pesquisar-btn-img" src="./assets/img/lupaicon.webp" alt="pesquisar"></button>
+            </div>
+            <div class="ad-nav">
+                <img class="ad-img" src="./assets/img/gifad.webp" alt="anuncio">
+    
+            </div>
+        </header>
+        <section class="section-nav-links">
+            <a id="btn-cep" href="#">
+                <img class="img-local-icon" src="./assets/img/localicon.png" alt="localização">
+                <div>
+                    <span class="inform-cep-span">Informe seu</span>
+                    <span class="cep-span">CEP</span>
+                </div>
+            </a>
+
+
+            <ul class="nav-links">
+                <li>Categorias</li>
+                <li>Ofertas</li>
+                <li>Cupons</li>
+                <li>Supermercado</li>
+                <li>Venda</li>
+            </ul>
+            <ul class="nav-links">
+                <li>Crie a sua conta</li>
+                <li>Entre</li>
+                <li id="carrinho-btn">Compras</li>
+            </ul>
+        </section>
+    </nav>
+    <main>
+
+        <article class="carrosel-article">
+            <button class="btn-carrosel" id="voltar">Voltar</button>
+            <img src="./assets/img/carrosel1.webp" id="img-carrosel" alt="img-carrosel">
+            <button class="btn-carrosel" id="avancar">Avançar</button>
+        </article>
+
+        <article class="produtos">
+            <h2>Ofertas</h2>
+            <section class="ofertas">
+                
+            </section>
+        </article>
+
+
+
+                
+        
+    <!--Modal feito por IA(Economizar tempo)-->
+        
+    <div id="overlay"></div>
+
+        
+        <div id="modal-carrinho">
+            <header class="modal-header">
+                <h2>Seu carrinho</h2>
+                <button id="fechar-carrinho">✖</button>
+            </header>
+
+            <section class="modal-body">
+               
+            </section>
+
+        <footer class="modal-footer">
+            <span class="total">Total: <span id="total"></span></span>
+            <button class="btn-comprar">Finalizar compra</button>
+        </footer>
+    </div>
+
+    </main>
+    <footer class="footer-pagina">
+        <ul class="ul-footer">
+            <li>Sobre</li>
+            <li>Outros Sites</li>
+            <li>Contato</li>
+            <li>Redes Sociais</li>
+            <li>Conta</li>
+        </ul>
+
+        <span>Copyright © 1999-2026 Ebazar.com.br LTDA.</span>
+
+    </footer>
+
+
+
+
+    <script src="./js/script.js"></script>
+    
+</body>
+</html>
